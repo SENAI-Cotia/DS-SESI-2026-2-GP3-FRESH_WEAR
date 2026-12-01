@@ -10,7 +10,6 @@ body {
 }
 
 
-/* PÁGINA */
 
 .pagina {
     width: 100%;
@@ -34,7 +33,6 @@ body {
 }
 
 
-/* LOGIN */
 
 .login {
     width: 470px;
@@ -45,7 +43,6 @@ body {
 }
 
 
-/* LOGO */
 
 .logo {
     width: 100%;
@@ -64,7 +61,6 @@ body {
 }
 
 
-/* TÍTULO */
 
 h2 {
     font-size: 26px;
@@ -81,7 +77,6 @@ h2 {
 }
 
 
-/* CAMPOS */
 
 .campo {
     width: 100%;
@@ -101,7 +96,6 @@ h2 {
 }
 
 
-/* ÍCONES DOS CAMPOS */
 
 .icone {
     width: 48px;
@@ -118,14 +112,12 @@ h2 {
 }
 
 
-/* ÍCONE DO CADEADO */
 
 .cadeado svg {
     display: block;
 }
 
 
-/* INPUTS */
 
 .campo input {
     width: 100%;
@@ -146,7 +138,6 @@ h2 {
 }
 
 
-/* ESQUECEU A SENHA */
 
 .esqueceu {
     display: block;
@@ -169,7 +160,6 @@ h2 {
 }
 
 
-/* BOTÃO ENTRAR */
 
 .entrar {
     width: 100%;
@@ -195,7 +185,6 @@ h2 {
 }
 
 
-/* OU */
 
 .ou {
     width: 100%;
@@ -226,7 +215,6 @@ h2 {
 }
 
 
-/* BOTÃO GOOGLE */
 
 .google {
     width: 100%;
@@ -258,25 +246,13 @@ h2 {
 }
 
 
-/* ÍCONE DO GOOGLE */
 
-.google-logo {
+.google-logo img {
     width: 20px;
     height: 20px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-}
-
-.google-logo svg {
-    display: block;
 }
 
 
-/* CADASTRO */
 
 .cadastro {
     margin-top: 25px;
