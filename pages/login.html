@@ -1,12 +1,172 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina de identificacao</title>
-    <link rel="stylesheet" href="../styles/cadastro.css">
+
+    <title>Fresh Gallery</title>
+
+    <link rel="stylesheet" href="../styles/login.css">
 </head>
+
 <body>
-    <h1>Pagina de identificacao</h1>    
+
+    <div class="pagina">
+
+        <div class="login">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="../img/fresh-logo.png" alt="Logo da Fresh Gallery">
+            </div>
+
+
+            <!-- TÍTULO -->
+            <h2>Bem-vindo de volta</h2>
+
+            <p class="subtitulo">
+                Entre na sua conta e descubra seu próximo estilo.
+            </p>
+
+
+            <!-- E-MAIL -->
+            <div class="campo">
+
+                <span class="icone">
+                    ✉
+                </span>
+
+                <input
+                    type="email"
+                    placeholder="E-mail"
+                >
+
+            </div>
+
+
+            <!-- SENHA -->
+            <div class="campo">
+
+                <span class="icone cadeado">
+
+                    <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                    >
+
+                        <rect
+                            x="5"
+                            y="10"
+                            width="14"
+                            height="11"
+                            rx="2"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                        />
+
+                        <path
+                            d="M8 10V7a4 4 0 0 1 8 0v3"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                        />
+
+                    </svg>
+
+                </span>
+
+                <input
+                    type="password"
+                    placeholder="Senha"
+                >
+
+            </div>
+
+
+            <!-- ESQUECEU A SENHA -->
+            <a href="#" class="esqueceu">
+                Esqueceu sua senha?
+            </a>
+
+
+            <!-- BOTÃO ENTRAR -->
+            <button class="entrar">
+                Entrar
+            </button>
+
+
+            <!-- OU -->
+            <div class="ou">
+
+                <span></span>
+
+                <p>ou</p>
+
+                <span></span>
+
+            </div>
+
+
+            <!-- GOOGLE -->
+            <button class="google">
+
+                <span class="google-logo">
+
+                    <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                    >
+
+                        <path
+                            fill="#4285F4"
+                            d="M21.35 12.27c0-.71-.06-1.4-.18-2.06H12v3.9h5.24a4.48 4.48 0 0 1-1.94 2.94v2.45h3.14c1.84-1.69 2.91-4.18 2.91-7.23z"
+                        />
+
+                        <path
+                            fill="#34A853"
+                            d="M12 21.99c2.63 0 4.84-.87 6.45-2.49l-3.14-2.45c-.87.58-1.98.92-3.31.92-2.54 0-4.69-1.72-5.46-4.03H3.3v2.53A9.74 9.74 0 0 0 12 21.99z"
+                        />
+
+                        <path
+                            fill="#FBBC05"
+                            d="M6.54 13.94a5.85 5.85 0 0 1 0-3.88V7.53H3.3a9.99 9.99 0 0 0 0 8.94l3.24-2.53z"
+                        />
+
+                        <path
+                            fill="#EA4335"
+                            d="M12 6.03c1.43 0 2.72.49 3.73 1.46l2.8-2.8C16.83 3.01 14.63 2 12 2a9.74 9.74 0 0 0-8.7 5.53l3.24 2.53C7.31 7.75 9.46 6.03 12 6.03z"
+                        />
+
+                    </svg>
+
+                </span>
+
+                <span>
+                    Entrar com Google
+                </span>
+
+            </button>
+
+
+            <!-- CADASTRO -->
+            <p class="cadastro">
+
+                Ainda não tem uma conta?
+
+                <a href="#">
+                    Cadastre-se
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
 </body>
+
 </html>
