@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #DFE6EE;
+}
+.Menu{
+    background-color:#01223C;
+    display: flex;
+    height: 90px;
+   
+    a{
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 35px;
+        margin-top: 32.5px;
+        font-size: 18px;
+    }
+    img{
+        width: 120px;
+        height: 55px;
+        margin-top: 13px;
+        margin-left: 40px;  
+    }
+    .lupadomenu{
+        img{
+            width: 35px;
+            margin-left: 200px;
+            margin-top: 25px;
+            margin-right: 7px;
+            height: 35px;
+            color: white;
+        }
+    }
+    .barradepesquisa input{
+        width: 850px;
+        height: 35px;
+        border-radius: 20px;
+        margin-top: 25px;
+        margin-right: 150px;
+        box-shadow: none;
+        border: none;
+    }
+}
+.rodape {
+    background-color: #0b263b;
+    width: 100%;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 40px;
+}
+
+.links-rodape {
+    display: flex;
+    gap: 30px;
+}
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    
+}
+.redes-sociais {
+    position: absolute;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+.banner{
+    width: 90%;
+    margin: 25px auto 0 auto;
+    
+    img{
+        width: 100%;
+        border-radius: 20px;
+        display: block;
+    }
+}
+
+.titulo-secao{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.produtos{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+
+ .produto{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        background-color: #B9DCF7;
+        width: 200px;
+        height: 240px;
+        border-radius: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img{
+            width: 150px;
+        }
+    }
+    .preco{
+        background-color: #0B4F84;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 16px;
+        text-decoration: none;
+        text-align: center;
+        width: 140px;
+        height: 30px;
+        line-height: 30px;
+        border-radius: 8px;
+        margin-top: 15px;
+    }
+    a.card:hover, a.preco:hover{
+        opacity: 0.85;
+        cursor: pointer;
+    }
+}
+.rodape {
+    background-color: #0b263b;
+    width: 100%;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 40px;
+}
+
+.links-rodape {
+    display: flex;
+    gap: 30px;
+}
+
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.redes-sociais {
+    position: absolute;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
