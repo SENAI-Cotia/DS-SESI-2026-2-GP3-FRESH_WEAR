@@ -1,0 +1,345 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Menu{
+    background-color:#01223C;
+    display: flex;
+    height: 90px;
+   
+    a{
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 35px;
+        margin-top: 32.5px;
+        font-size: 18px;
+    }
+    img{
+        width: 120px;
+        height: 55px;
+        margin-top: 13px;
+        margin-left: 40px;  
+    }
+    .lupadomenu{
+        img{
+            width: 35px;
+            margin-left: 200px;
+            margin-top: 25px;
+            margin-right: 7px;
+            height: 35px;
+            color: white;
+        }
+    }
+    .barradepesquisa input{
+        width: 850px;
+        height: 35px;
+        border-radius: 20px;
+        margin-top: 25px;
+        margin-right: 150px;
+        box-shadow: none;
+        border: none;
+    }
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: #0b2638;
+}
+
+main {
+    width: 94%;
+    max-width: none;
+    margin: 0 auto;
+}
+
+/* BANNER SUPERIOR */
+.banner-principal {
+  
+    width: 110%;
+    max-width: 1680px;
+    height: 500px;
+    margin: 20px auto;
+    border-radius: 16px;
+    padding: 40px 60px;
+}
+
+.banner-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+
+/* SOBRE A FRESHWEAR */
+.sobre {
+    width: 85%;
+    max-width: 1350px;
+    margin: 55px auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.texto-sobre {
+    flex: 1;
+    min-width: 0;
+}
+
+.texto-sobre h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 4px solid #78b9d9;
+    width: fit-content;
+    color: #0b2638;
+}
+
+.texto-sobre h1 span {
+    color: #397b9e;
+}
+
+.texto-sobre p {
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 20px;
+    color: #0b2638;
+}
+
+.imagem-sobre {
+    width: 43%;
+    max-width: 480px;
+    height: 395px;
+    flex-shrink: 0;
+}
+
+.imagem-sobre img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 17px;
+}
+
+.frase {
+    background-color: #b9e0f2;
+    border-radius: 25px;
+    padding: 14px 14px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #0b2638;
+}
+
+
+/* BENEFÍCIOS */
+.beneficios {
+    width: 94%;
+    margin: 28px auto 24px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.beneficio {
+    background-color: #b9e0f2;
+    border-radius: 35px;
+    flex: 1;
+    min-width: 0;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 20px 24px;
+    gap: 12px;
+}
+
+.beneficio img {
+    width: 45px;
+    height: 55px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.beneficio h3 {
+    font-size: 23px;
+    margin-bottom: 3px;
+}
+
+.beneficio p {
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+/* TECNOLOGIA FRESHTECH */
+.tecnologia {
+    width: 100%;
+    height: 305px;
+    margin: 24px auto 30px;
+    border-radius: 12px;
+
+    background-image: url("../img.sobre/Fundo.png");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 35px;
+    gap: 20px;
+}
+
+.texto-tecnologia {
+    width: 37%;
+    flex-shrink: 0;
+}
+
+.texto-tecnologia h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 5px;
+    margin-left: 200px;
+}
+
+.texto-tecnologia h2 span {
+    color: #397b9e;
+}
+
+.texto-tecnologia p {
+    font-size: 22px;
+    font-weight: 600;
+    max-width: 530px;
+    line-height: 1.4;
+    margin-left: 200px;
+}
+
+.caracteristicas {
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    border-radius: 80px;
+    background-color: #B4DCF5;
+    width: 80px;
+    height: 195px;
+}
+
+.caracteristica {
+    text-align: center;
+    flex: 1;
+    min-width: 0;
+}
+
+.caracteristica img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.caracteristica h3 {
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.caracteristica p {
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+/* CELULAR */
+@media (max-width: 700px) {
+
+    main {
+        width: 96%;
+    }
+
+    .banner-principal {
+        width: 94%;
+        height: 130px;
+    }
+
+    .sobre {
+        width: 94%;
+        flex-direction: column;
+    }
+
+    .texto-sobre {
+        width: 100%;
+    }
+
+    .imagem-sobre {
+        width: 100%;
+        max-width: none;
+        height: 220px;
+    }
+
+    .beneficios {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .beneficio {
+        width: 100%;
+    }
+
+    .tecnologia {
+        height: auto;
+        min-height: 300px;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .texto-tecnologia {
+        width: 100%;
+    }
+
+    .caracteristicas {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}
+
+.rodape {
+    background-color: #0b263b;
+    width: 100%;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 40px;
+}
+
+.links-rodape {
+    display: flex;
+    gap: 30px;
+}
+
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.redes-sociais {
+    position: absolute;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
