@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #dfe5ec;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+
+.Menu {
+    background-color: #01223C;
+    display: flex;
+    height: 90px;
+
+    a {
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 35px;
+        margin-top: 32.5px;
+        font-size: 18px;
+    }
+
+    img {
+        width: 120px;
+        height: 55px;
+        margin-top: 13px;
+        margin-left: 40px;
+    }
+
+    .lupadomenu img {
+        width: 35px;
+        height: 35px;
+        margin-left: 200px;
+        margin-top: 25px;
+        margin-right: 7px;
+    }
+
+    .barradepesquisa input {
+        width: 850px;
+        height: 35px;
+        border-radius: 20px;
+        margin-top: 25px;
+        margin-right: 150px;
+        border: none;
+        box-shadow: none;
+    }
+}
+
+
+main {
+    padding: 1px 38px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 63px;
+    font-weight: 600;
+    margin: 19px 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+hr {
+    border: none;
+    border-top: 6px solid #5a8fb8;
+    margin: 40px 29px ;
+}
+
+.produto {
+    display: flex;
+    align-items: flex-start;
+    gap: 210px;
+}
+
+
+.coluna-imagem {
+    width: 581px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+.card-imagem {
+    width: 100%;
+    background: #0b5384;
+    border-radius: 12px;
+    padding: 15px 31px 31px;
+    box-sizing: border-box;
+}
+
+.card-imagem p {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.foto {
+    background: white;
+    border-radius: 19px;
+    height: 651px;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 19px;
+}
+
+.miniaturas {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.miniaturas img {
+    flex: 1;
+    min-width: 0;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #0b5384;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.preco {
+    background: #0b5384;
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    width: 220px;
+    padding: 8px 0;
+    border-radius: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.coluna-info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 60px;
+}
+
+.descricao {
+    background: #0b5384;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    padding: 26px 28px;
+    border-radius: 10px;
+    width: 640px;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.detalhes,
+.tamanhos {
+    background: #0b5384;
+    color: white;
+    border-radius: 10px;
+    padding: 20px 28px;
+    width: 640px;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.detalhes p,
+.tamanhos p {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.detalhes ul {
+    list-style: none;
+}
+
+.detalhes li {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.lista-tamanhos {
+    display: flex;
+    gap: 14px;
+}
+
+.lista-tamanhos button {
+    width: 64px;
+    height: 44px;
+    border: 3px solid transparent;
+    border-radius: 8px;
+    background: #e3e8ee;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.lista-tamanhos button.ativo {
+    background: #0b5384;
+    color: white;
+    border-color: white;
+}
+
+.linha-compra {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.quantidade {
+    background: #0b5384;
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0 20px;
+    height: 70px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.quantidade button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 6px;
+    background: #e3e8ee;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.confirmar {
+    background: #0b5384;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    height: 70px;
+    width: 200px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.confirmar {
+    background: #0b5384;
+}
+
+
+.rodape {
+    background-color: #0b263b;
+    width: 100%;
+    height: 74px;
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.links-rodape {
+    display: flex;
+    gap: 30px;
+}
+
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.redes-sociais {
+    position: absolute;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}

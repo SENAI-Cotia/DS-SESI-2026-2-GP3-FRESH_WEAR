@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produto</title>
+    <link rel="stylesheet" href="../styles/produto.css">
+</head>
+<body>
+    <div class="Menu">
+        <img src="../imagens/Logo.png">
+        <div class="lupadomenu">
+            <img src="../imagens/lupa.png">
+        </div>
+        <div class="barradepesquisa">
+            <input type="text" placeholder="   Buscar...">
+        </div>
+        <a href="">Início</a>
+        <a href="">Sobre</a>
+        <a href="">Carrinho</a>
+        <a href="">Perfil</a>
+    </div>
+
+    <main>
+        <h1>Camiseta Básica</h1>
+
+        <div class="produto">
+
+            <div class="coluna-imagem">
+                <div class="card-imagem">
+                    <p>Camiseta Básica Azul Marinho</p>
+                    <div class="foto">
+                        <img id="fotoPrincipal" src="../imagens/camisa_azul_escura.png" alt="Camiseta azul marinho">
+                    </div>
+                </div>
+
+                <div class="miniaturas">
+                    <img src="../imagens/camisaverdee.png" alt="Foto 1" onclick="trocarFoto(this.src)">
+                    <img src="../imagens/camisa_rosa.png" alt="Foto 2" onclick="trocarFoto(this.src)">
+                    <img src="../imagens/camisa_listrada.png" alt="Foto 3" onclick="trocarFoto(this.src)">
+                </div>
+
+                <div class="preco">R$69,99</div>
+            </div>
+
+            <div class="coluna-info">
+
+                <div class="descricao">
+                    Elegância e versatilidade em uma peça indispensável no guarda-roupa. Com tecido macio e confortável, esta camisa possui modelagem clássica e um tom azul-marinho sofisticado, ideal para criar combinações que vão do casual ao mais arrumado. Fácil de combinar com diferentes peças, é perfeita para quem busca praticidade sem abrir mão do estilo.
+                </div>
+
+                <div class="detalhes">
+                    <p>Detalhes</p>
+                    <ul>
+                        <li>Modelagem: reta clássica</li>
+                        <li>Gola: redonda com acabamento canelado</li>
+                        <li>Manga: curta</li>
+                        <li>Cor: azul escura</li>
+                    </ul>
+                </div>
+
+                <div class="tamanhos">
+                    <p>Tamanho</p>
+                    <div class="lista-tamanhos">
+                        <button onclick="escolherTamanho('P', this)">P</button>
+                        <button class="ativo" onclick="escolherTamanho('M', this)">M</button>
+                        <button onclick="escolherTamanho('G', this)">G</button>
+                        <button onclick="escolherTamanho('GG', this)">GG</button>
+                    </div>
+                </div>
+
+                <div class="linha-compra">
+                    <div class="quantidade">
+                        <button onclick="mudar(1)">+</button>
+                        <span id="qtd">1</span>
+                        <button onclick="mudar(-1)">-</button>
+                    </div>
+
+                    <button class="confirmar" onclick="confirmar()">Confirmar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <script>
+        let quantidade = 1;
+        let tamanho = "M";
+
+        function mudar(valor) {
+            quantidade = quantidade + valor;
+            if (quantidade < 1) quantidade = 1;
+            document.getElementById("qtd").textContent = quantidade;
+        }
+
+        function escolherTamanho(novoTamanho, botao) {
+            tamanho = novoTamanho;
+            let botoes = document.querySelectorAll(".lista-tamanhos button");
+            for (let i = 0; i < botoes.length; i++) {
+                botoes[i].classList.remove("ativo");
+            }
+            botao.classList.add("ativo");
+        }
+
+        function trocarFoto(caminho) {
+            document.getElementById("fotoPrincipal").src = caminho;
+        }
+
+        function confirmar() {
+            alert("Adicionado ao carrinho: " + quantidade + " unidade(s), tamanho " + tamanho);
+        }
+    </script>
+    </main>
+
+    <footer class="rodape">
+        <div class="links-rodape">
+            <a href="#">Políticas</a>
+            <a href="#">Ajuda</a>
+            <a href="#">Contato</a>
+        </div>
+
+        <div class="redes-sociais">
+            <a href="#">
+                <img src="../imagens/instagram.png" alt="Instagram">
+            </a>
+            <a href="#">
+                <img src="../imagens/tiktok.png" alt="TikTok">
+            </a>
+            <a href="#">
+                <img src="../imagens/youtube.png" alt="YouTube">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
