@@ -20,85 +20,46 @@ body {
 }
 
 /* Cabeçalho Tela Inteira */
-.Menu {
-    background-color: #01223C;
+.Menu{
+    background-color:#01223C;
     display: flex;
-    align-items: center;
     height: 90px;
-    width: 100%;
-    padding: 0 30px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.Menu .logo {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 26px;
-    letter-spacing: 3px;
-    line-height: 1;
-    text-align: center;
-    color: #ffffff;
-    text-decoration: none;
-    flex-shrink: 0;
-}
-
-.Menu .logo span {
-    display: block;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 10px;
-    letter-spacing: 5px;
-    margin-top: 4px;
-    color: #99ccff;
-}
-
-.Menu .lupadomenu {
-    margin-left: 25px;
-    margin-right: 8px;
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-}
-
-.Menu .lupadomenu img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-}
-
-.Menu .barradepesquisa {
-    flex: 1;
-    min-width: 180px;
-    max-width: 600px;
-    margin-right: 20px;
-}
-
-.Menu .barradepesquisa input {
-    width: 100%;
-    height: 35px;
-    border-radius: 20px;
-    padding: 0 15px;
-    box-shadow: none;
-    border: none;
-    outline: none;
-    font-size: 15px;
-    background-color: #ffffff;
-    color: #01223C;
-}
-
-.Menu > a:not(.logo) {
-    font-family: Arial, Helvetica, sans-serif;
-    color: white;
-    text-decoration: none;
-    text-align: center;
-    margin-left: 16px;
-    margin-right: 16px;
-    font-size: 16px;
-    white-space: nowrap;
-}
-
-.Menu > a:not(.logo):hover {
-    text-decoration: underline;
+   
+    a{
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 35px;
+        margin-top: 32.5px;
+        font-size: 18px;
+    }
+    img{
+        width: 120px;
+        height: 55px;
+        margin-top: 13px;
+        margin-left: 40px;  
+    }
+    .lupadomenu{
+        img{
+            width: 35px;
+            margin-left: 200px;
+            margin-top: 25px;
+            margin-right: 7px;
+            height: 35px;
+            color: white;
+        }
+    }
+    .barradepesquisa input{
+        width: 850px;
+        height: 35px;
+        border-radius: 20px;
+        margin-top: 25px;
+        margin-right: 150px;
+        box-shadow: none;
+        border: none;
+    }
 }
 
 /* Container Principal Tela Inteira */
