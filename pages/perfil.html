@@ -4,15 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fresh Gallery - Meu Perfil</title>
-    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="stylesheet" href="../styles/estilos.css">
     <style>
-        .perfil-grid {
-            display: grid;
-            grid-template-columns: 320px 1fr;
-            gap: 28px;
-            align-items: start;
+    .Menu{
+    background-color:#01223C;
+    display: flex;
+    height: 90px;
+   
+    a{
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 35px;
+        margin-top: 32.5px;
+        font-size: 18px;
+    }
+    img{
+        width: 120px;
+        height: 55px;
+        margin-top: 13px;
+        margin-left: 40px;  
+    }
+    .lupadomenu{
+        img{
+            width: 35px;
+            margin-left: 200px;
+            margin-top: 25px;
+            margin-right: 7px;
+            height: 35px;
+            color: white;
         }
-
+    }
+    .barradepesquisa input{
+        width: 850px;
+        height: 35px;
+        border-radius: 20px;
+        margin-top: 25px;
+        margin-right: 150px;
+        box-shadow: none;
+        border: none;
+    }
+}
         @media (max-width: 900px) {
             .perfil-grid {
                 grid-template-columns: 1fr;
@@ -341,19 +375,21 @@
 </head>
 <body>
 
-    <header class="Menu">
-        <a href="index.html" class="logo">FRESH<span>GALLERY</span></a>
+          <div class="Menu">
+        <img src="../img.inicio/Logo.png">
         <div class="lupadomenu">
-            <img src="./img/lupa.png" alt="Buscar">
+            <img src="../img.inicio/lupa.png">
         </div>
         <div class="barradepesquisa">
-            <input type="text" id="campoBusca" placeholder="   Buscar..." onkeyup="filtrarFavoritos()">
+       
+            <input type="text" placeholder="   Buscar...">
+           
         </div>
-        <a href="index.html">Início</a>
-        <a href="bermudas.html">Sobre</a>
-        <a href="index.html#galeria">Carrinho (<span id="contadorCarrinho">0</span>)</a>
-        <a href="perfil.html">Perfil</a>
-    </header>
+    <a href="">Início</a>
+    <a href="./pages/sobre.html">Sobre</a>
+    <a href="">Carrinho</a>
+    <a href="">Perfil</a>
+    </div>
 
     <main class="container">
         <section class="banner">
