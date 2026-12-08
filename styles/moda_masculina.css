@@ -5,12 +5,18 @@
   list-style: none;
 }
 
-.Menu{
-    background-color:#01223C;
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #01223C;
+}
+
+.Menu {
+    background-color: #01223C;
     display: flex;
     height: 90px;
-   
-    a{
+
+    a {
         font-family: Arial, Helvetica, sans-serif;
         color: white;
         text-decoration: none;
@@ -20,32 +26,33 @@
         margin-top: 32.5px;
         font-size: 18px;
     }
-    img{
+
+    img {
         width: 120px;
         height: 55px;
         margin-top: 13px;
-        margin-left: 40px;  
+        margin-left: 40px;
     }
-    .lupadomenu{
-        img{
-            width: 35px;
-            margin-left: 200px;
-            margin-top: 25px;
-            margin-right: 7px;
-            height: 35px;
-            color: white;
-        }
+
+    .lupadomenu img {
+        width: 35px;
+        height: 35px;
+        margin-left: 200px;
+        margin-top: 25px;
+        margin-right: 7px;
     }
-    .barradepesquisa input{
+
+    .barradepesquisa input {
         width: 850px;
         height: 35px;
         border-radius: 20px;
         margin-top: 25px;
         margin-right: 150px;
-        box-shadow: none;
         border: none;
+        box-shadow: none;
     }
 }
+
 
 .rodape {
     background-color: #0b263b;
@@ -84,3 +91,88 @@
     object-fit: contain;
 }
 
+.produto-unico {
+  width: 90%;
+  min-height: 80vh;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.produto-unico img {
+  width: 45%;
+  max-height: 500px;
+  object-fit: contain;
+}
+
+.info-produto h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.info-produto .preco {
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.info-produto .botao {
+  display: inline-block;
+  padding: 15px 40px;
+  background-color: white;
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 6px;
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-between; 
+    gap: 20px;                      
+    padding: 20px 40px;             
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1;                        
+    min-width: 280px;               
+    border: 1px solid ;
+    background-color: #b4dcf5;
+    padding: 20px;
+    border-radius: 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.box img {
+    width: 100%;                  
+    max-width: 250px;              
+    height: 250px;                                  
+    margin-bottom: 15px;
+}
+
+.box p {
+    margin: 10px 0;
+    font-size: 25px;
+}
+
+.box a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #033960;
+    color: white;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 20px;
+}
