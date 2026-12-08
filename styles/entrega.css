@@ -1,0 +1,331 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #063e66;
+}
+
+
+
+.Menu {
+    width: 100%;
+    height: 90px;
+
+    background-color: #01223C;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 40px;
+}
+
+.Menu .logo {
+    width: 120px;
+    height: 55px;
+}
+
+.Menu .lupadomenu {
+    margin-left: 150px;
+    margin-right: 7px;
+}
+
+.Menu .lupadomenu img {
+    width: 35px;
+    height: 35px;
+}
+
+.barradepesquisa {
+    margin-right: auto;
+}
+
+.barradepesquisa input {
+    width:  min(730px, 45vw);
+    height: 35px;
+
+    border-radius: 20px;
+
+    border: none;
+    box-shadow: none;
+
+    padding: 0 12px;
+}
+
+.Menu a {
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: white;
+    text-decoration: none;
+
+    text-align: center;
+
+    margin-left: 30px;
+    margin-right: 15px;
+
+    font-size: 18px;
+}
+
+
+
+main {
+    width: 100%;
+    min-height: calc(100vh - 90px);
+
+    background: white;
+}
+
+
+
+.pagina {
+    width: 100%;
+    max-width: 1210px;
+
+    min-height: calc(100vh - 90px);
+
+    margin: auto;
+
+    padding: 25px 36px;
+
+    background: white;
+}
+
+
+
+.etapas {
+    width: 660px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #ccc;
+}
+
+.etapas div {
+    width: 90px;
+    line-height: 16px;
+}
+
+.etapas .ativo {
+    color: #073f68;
+}
+
+.etapas span {
+    width: 75px;
+    height: 1px;
+
+    background: #ddd;
+}
+
+
+
+h2 {
+    margin-top: 15px;
+    font-size: 26px;
+}
+
+.subtitulo {
+    margin: 4px 0 9px;
+}
+
+
+
+.conteudo {
+    display: flex;
+    gap: 110px;
+}
+
+
+
+.formulario {
+    width: 668px;
+}
+
+
+
+.caixa {
+    border: 1px solid #d3d3d3;
+    border-radius: 12px;
+
+    padding: 16px;
+
+    margin-bottom: 9px;
+}
+
+.entrega {
+    padding: 16px;
+}
+
+
+
+.frete {
+    height: 55px;
+
+    border: 1px solid #ddd;
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 8px 12px;
+
+    margin-bottom: 10px;
+
+    font-size: 12px;
+}
+
+.frete:has(input:checked) {
+    border-color: #0b4d78;
+}
+
+.frete label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    flex: 1;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.frete input {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    margin: 0;
+    padding: 0;
+
+    accent-color: #0b4d78;
+}
+
+.frete span {
+    line-height: 16px;
+}
+
+.frete b {
+    display: block;
+    font-size: 12px;
+}
+
+.frete small {
+    display: block;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.frete > strong {
+    font-size: 12px;
+}
+
+
+
+.resumo {
+    width: 300px;
+    min-height: 320px;
+
+    border: 1px solid #d8dfe5;
+    border-radius: 14px;
+
+    padding: 16px;
+
+    color: #063e66;
+}
+
+.resumo h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+
+
+.produto {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    font-size: 12px;
+
+    margin-bottom: 18px;
+}
+
+.produto span {
+    line-height: 17px;
+}
+
+.produto > b {
+    white-space: nowrap;
+}
+
+
+
+.valores {
+    border-top: 1px solid #ddd;
+
+    padding-top: 12px;
+
+    font-size: 12px;
+}
+
+.valores p {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+}
+
+.valores h3 {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid #ddd;
+
+    margin-top: 10px;
+    padding-top: 13px;
+
+    font-size: 16px;
+}
+
+.valores h3 span {
+    font-size: 20px;
+}
+
+
+
+.resumo button {
+    display: block;
+
+    width: 205px;
+    height: 30px;
+
+    margin: 13px auto;
+
+    border: 0;
+    border-radius: 7px;
+
+    background: #0b466f;
+
+    color: white;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
