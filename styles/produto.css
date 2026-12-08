@@ -73,7 +73,7 @@ hr {
 .produto {
     display: flex;
     align-items: flex-start;
-    gap: 210px;
+    gap: 460px;
 }
 
 
@@ -91,6 +91,7 @@ hr {
     border-radius: 12px;
     padding: 15px 31px 31px;
     box-sizing: border-box;
+    margin-left: 350px;
 }
 
 .card-imagem p {
@@ -118,6 +119,7 @@ hr {
     display: flex;
     gap: 12px;
     width: 100%;
+    margin-left: 350px;
 }
 
 .miniaturas img {
@@ -142,6 +144,7 @@ hr {
     padding: 8px 0;
     border-radius: 10px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 350px;
 }
 
 
@@ -160,7 +163,7 @@ hr {
     line-height: 1.5;
     padding: 26px 28px;
     border-radius: 10px;
-    width: 640px;
+    width: 940px;
     box-sizing: border-box;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
