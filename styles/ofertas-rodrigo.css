@@ -1,0 +1,448 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #eaf6fc;
+    color: #01223C;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* MENU SUPERIOR */
+
+.Menu {
+    width: 100%;
+    min-height: 90px;
+    background-color: #01223C;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 5%;
+    gap: 25px;
+
+    position: relative;
+    z-index: 10;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+.barra-pesquisa {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 25px;
+    padding: 5px 12px;
+    width: 35%;
+}
+
+.barra-pesquisa input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.barra-pesquisa button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.barra-pesquisa button img {
+    width: 20px;
+    height: 20px;
+}
+
+.Menu nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.Menu nav a {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* BANNER DE OFERTAS */
+
+.banner-ofertas {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #01223C;
+}
+
+.banner-ofertas > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.texto-ofertas {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    text-align: center;
+    z-index: 1;
+}
+
+.texto-ofertas h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, .4);
+}
+
+
+/* PRODUTOS */
+
+.produtos {
+    width: 100%;
+    padding: 50px 5%;
+}
+
+.produtos h2 {
+    color: #01223C;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card-produto {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .10);
+    transition: transform .3s;
+}
+
+.card-produto:hover {
+    transform: translateY(-5px);
+}
+
+.card-produto img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    padding: 10px;
+}
+
+.card-produto h3 {
+    font-size: 18px;
+    margin: 10px 15px;
+}
+
+.card-produto p {
+    margin: 5px 15px;
+    font-size: 16px;
+}
+
+.card-produto .preco {
+    color: #164966;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 15px;
+}
+
+.card-produto button {
+    width: calc(100% - 30px);
+    margin: 10px 15px 15px;
+    padding: 12px;
+
+    background-color: #01223C;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color .3s;
+}
+
+.card-produto button:hover {
+    background-color: #164966;
+}
+
+
+/* BENEFÍCIOS */
+
+.beneficios {
+    width: 100%;
+    padding: 45px 5%;
+    background-color: #d8edf7;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+}
+
+.beneficios div {
+    text-align: center;
+    flex: 1;
+}
+
+.beneficios h3 {
+    color: #01223C;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.beneficios p {
+    color: #164966;
+    font-size: 15px;
+}
+
+
+/* SEÇÃO DE OFERTAS */
+
+.secao-ofertas {
+    width: 100%;
+    padding: 50px 5%;
+}
+
+.secao-ofertas h2 {
+    color: #01223C;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.lista-ofertas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card-oferta {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .10);
+    transition: transform .3s;
+}
+
+.card-oferta:hover {
+    transform: translateY(-5px);
+}
+
+.card-oferta img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    display: block;
+    padding: 10px;
+}
+
+.card-oferta h3 {
+    font-size: 18px;
+    margin: 10px 15px;
+}
+
+.card-oferta p {
+    margin: 5px 15px;
+    font-size: 16px;
+}
+
+.card-oferta button {
+    width: calc(100% - 30px);
+    margin: 10px 15px 15px;
+    padding: 12px;
+
+    background-color: #01223C;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.card-oferta button:hover {
+    background-color: #164966;
+}
+
+
+/* CHAMADA FINAL */
+
+.chamada-final {
+    width: 100%;
+    padding: 60px 5%;
+    background-color: #01223C;
+    text-align: center;
+    color: white;
+}
+
+.chamada-final h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.chamada-final p {
+    font-size: 17px;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    width: 100%;
+    background-color: #01223C;
+    color: white;
+    padding: 35px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.rodape a {
+    color: white;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+.rodape nav {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .lista-produtos,
+    .lista-ofertas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .barra-pesquisa {
+        width: 60%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .Menu {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .Menu nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .barra-pesquisa {
+        width: 100%;
+    }
+
+    .texto-ofertas h1 {
+        font-size: 26px;
+    }
+
+    .lista-produtos,
+    .lista-ofertas {
+        grid-template-columns: 1fr;
+    }
+
+    .beneficios {
+        flex-direction: column;
+    }
+
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rodape nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.rodape {
+    background-color: #0b263b;
+    width: 100%;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 40px;
+}
+
+.links-rodape {
+    display: flex;
+    gap: 30px;
+}
+
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.redes-sociais {
+    position: absolute;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}

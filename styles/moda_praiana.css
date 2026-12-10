@@ -1,7 +1,522 @@
-*{
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
-h1{
-    color: black;
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #eaf6fc;
+    color: #01223C;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* MENU SUPERIOR */
+
+.Menu {
+    width: 100%;
+    min-height: 90px;
+    background-color: #01223C;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 5%;
+    gap: 25px;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.barra-pesquisa {
+    display: flex;
+    align-items: center;
+
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+
+    width: 280px;
+    height: 38px;
+}
+
+.barra-pesquisa input {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.barra-pesquisa button {
+    height: 100%;
+    width: 45px;
+
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.barra-pesquisa button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.Menu nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.Menu nav a {
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.Menu nav a:hover {
+    color: #8ed8f8;
+}
+
+/* BANNER MODA PRAIANA */
+
+.img-fundo-verao {
+    width: 100vw;
+    min-height: 400px;
+
+    position: relative;
+    margin-left: calc(50% - 50vw);
+
+    overflow: hidden;
+    background-color: #164966;
+}
+
+/* IMAGEM DO BANNER */
+
+.img-fundo-verao > img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* TEXTO DO BANNER */
+
+.texto-banner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+.texto-banner h1 {
+    font-size: 48px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+/* PRODUTOS DA MODA PRAIANA */
+
+.produtos {
+    padding: 55px 5%;
+    text-align: center;
+}
+
+.produtos h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: #01223C;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card-produto {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.card-produto:hover {
+    transform: translateY(-5px);
+}
+
+.card-produto img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card-produto h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.card-produto p {
+    font-size: 17px;
+    font-weight: bold;
+    color: #164966;
+    margin-bottom: 15px;
+}
+
+.card-produto button {
+    background-color: #01223C;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+.card-produto button:hover {
+    background-color: #164966;
+}
+
+
+/* BANNER DE OFERTAS */
+
+.banner-ofertas {
+    width: 100%;
+    height: 380px;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #01223C;
+    background-image: url("../img/fundo-azul-triangulo-oferta-rodrigo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.texto-ofertas {
+    text-align: center;
+    padding: 20px;
+}
+
+.texto-ofertas h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+
+/* BENEFÍCIOS */
+
+.beneficios {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.beneficios h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.beneficios p {
+    font-size: 16px;
+    color: #164966;
+    line-height: 1.6;
+}
+
+
+/* TÍTULO DAS PROMOÇÕES */
+
+.secao-ofertas {
+    padding: 30px 5% 60px;
+}
+
+.titulo-promocoes {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+
+/* LISTA DE OFERTAS */
+
+.lista-ofertas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* CARD DE OFERTA */
+
+.card-oferta {
+    position: relative;
+
+    background-color: white;
+    border-radius: 12px;
+
+    padding: 15px;
+    text-align: center;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.card-oferta:hover {
+    transform: translateY(-5px);
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+
+    margin-bottom: 10px;
+}
+
+.desconto {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    background-color: #164966;
+    color: white;
+
+    padding: 7px 12px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.informacoes-produto h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.precos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-bottom: 15px;
+}
+
+.preco-atual {
+    color: #01223C;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.preco-antigo {
+    color: #888;
+    font-size: 14px;
+    text-decoration: line-through;
+}
+
+.informacoes-produto button {
+    width: 100%;
+
+    background-color: #01223C;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 12px;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.informacoes-produto button:hover {
+    background-color: #164966;
+}
+
+
+/* CHAMADA FINAL */
+
+.chamada-final {
+    background-color: #164966;
+    color: white;
+
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.chamada-final h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.chamada-final p {
+    font-size: 16px;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    width: 100%;
+    background-color: #0b263b;
+    color: white;
+
+    min-height: 74px;
+    padding: 20px 5%;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+
+    position: relative;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.links-rodape {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.redes-sociais {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.rodape a:hover {
+    color: #8ed8f8;
+}
+
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.rodape p {
+    width: 100%;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .lista-ofertas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .Menu {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .Menu nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .barra-pesquisa {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* BANNER DE OFERTAS */
+
+    .banner-ofertas {
+        height: 280px;
+    }
+
+    .texto-ofertas h1 {
+        font-size: 30px;
+    }
+
+    /* PRODUTOS */
+
+    .lista-produtos,
+    .lista-ofertas {
+        grid-template-columns: 1fr;
+    }
+
+    /* RODAPÉ */
+
+    .links-rodape,
+    .redes-sociais {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
 }
