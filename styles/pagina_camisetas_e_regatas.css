@@ -162,6 +162,17 @@ box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 transform: translateY(-5px);
 transition: 0.3s;
 }
+.desconto {
+position: absolute;
+top: 12px;
+left: 12px;
+background-color: #01223C;
+color: white;
+padding: 7px 12px;
+border-radius: 5px;
+font-size: 13px;
+font-weight: bold;
+}
 .imagem-produto {
 width: 100%;
 height: 220px;
@@ -185,6 +196,11 @@ color: #01223C;
 font-size: 19px;
 font-weight: bold;
 }
+.preco-antigo {
+color: #888;
+font-size: 14px;
+text-decoration: line-through;
+}
 .card-imagem button {
 background-color: #01223C;
 color: white;
@@ -197,7 +213,6 @@ cursor: pointer;
 .card-imagem button:hover {
 background-color: #164c70;
 }
-
 /* rodape das ofertas */
 .rodape {
     background-color: #0b263b;
