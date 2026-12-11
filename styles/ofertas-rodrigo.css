@@ -212,72 +212,75 @@ a {
 
 /* SEÇÃO DE OFERTAS */
 
-.secao-ofertas {
-    width: 100%;
-    padding: 50px 5%;
-}
-
-.secao-ofertas h2 {
-    color: #01223C;
-    font-size: 30px;
-    margin-bottom: 30px;
-}
-
 .lista-ofertas {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
+display: grid;
+grid-template-columns: repeat(4, minmax(0, 1fr));
+gap: 25px;
 }
-
 .card-oferta {
-    background-color: white;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, .10);
-    transition: transform .3s;
+position: relative;
+background-color: white;
+border: 1px solid #ddd;
+border-radius: 12px;
+padding: 20px;
+text-align: center;
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
-
 .card-oferta:hover {
-    transform: translateY(-5px);
+transform: translateY(-5px);
+transition: 0.3s;
 }
-
-.card-oferta img {
-    width: 100%;
-    height: 230px;
-    object-fit: contain;
-    display: block;
-    padding: 10px;
+.desconto {
+position: absolute;
+top: 12px;
+left: 12px;
+background-color: #01223C;
+color: white;
+padding: 7px 12px;
+border-radius: 5px;
+font-size: 13px;
+font-weight: bold;
 }
-
-.card-oferta h3 {
-    font-size: 18px;
-    margin: 10px 15px;
+.imagem-produto {
+width: 100%;
+height: 220px;
+object-fit: contain;
+margin-bottom: 15px;
 }
-
-.card-oferta p {
-    margin: 5px 15px;
-    font-size: 16px;
+.informacoes-produto h3 {
+font-size: 17px;
+margin-bottom: 15px;
+color: #01223C;
 }
-
+.precos {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 12px;
+margin-bottom: 15px;
+}
+.preco-atual {
+color: #01223C;
+font-size: 19px;
+font-weight: bold;
+}
+.preco-antigo {
+color: #888;
+font-size: 14px;
+text-decoration: line-through;
+}
 .card-oferta button {
-    width: calc(100% - 30px);
-    margin: 10px 15px 15px;
-    padding: 12px;
-
-    background-color: #01223C;
-    color: white;
-
-    border: none;
-    border-radius: 6px;
-
-    font-size: 15px;
-    cursor: pointer;
+background-color: #01223C;
+color: white;
+border: none;
+border-radius: 6px;
+padding: 10px 20px;
+font-size: 18px;
+cursor: pointer;
 }
-
 .card-oferta button:hover {
-    background-color: #164966;
+background-color: #164c70;
 }
-
 
 /* CHAMADA FINAL */
 
