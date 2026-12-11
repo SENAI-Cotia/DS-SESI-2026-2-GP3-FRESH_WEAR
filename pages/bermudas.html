@@ -1,382 +1,156 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fresh Gallery - Shorts e Bermudas</title>
+    <title>Fresh Gallery | Shorts e Bermudas</title>
     <link rel="stylesheet" href="../styles/estilos.css">
 </head>
 <body>
 
-        <div class="Menu">
-        <img src="../imagens/Logo.png">
+    <div class="Menu">
+        <img src="../imagens/logo.png">
         <div class="lupadomenu">
             <img src="../imagens/lupa.png">
         </div>
         <div class="barradepesquisa">
+       
             <input type="text" placeholder="   Buscar...">
+           
         </div>
-        <a href="inicio.html">Início</a>
-        <a href="sobre.html">Sobre</a>
-        <a href="carrinho.html">Carrinho</a>
-        <a href="perfil.html">Perfil</a>
+    <a href="../pages/inicio.html">Início</a>
+    <a href="../pages/sobre.html">Sobre</a>
+    <a href="../pages/carrinho.html">Carrinho</a>
+    <a href="../pages/configuracao.html">Perfil</a>
     </div>
 
-    <main class="container">
-        <section class="banner">
-            <div class="banner-texto">
-                <span class="banner-tag">Linha ModaTech</span>
-                <h1>Shorts e Bermudas</h1>
-                <p>Estilo, conforto e frescor em todas as ocasiões.</p>
-                
-                <div class="beneficios">
-                    <span>❄ Tecido respirável</span>
-                    <span>≈ Toque leve</span>
-                    <span>✔ Liberdade de movimento</span>
-                    <span>🪶 Toque macio</span>
-                </div>
-                
-                <a href="#produtos" class="btn-banner">Descobrir coleção →</a>
-            </div>
-            
-            <div class="banner-direita">
-                <div class="banner-frase">
-                    Seja leve.<br>Sempre.
-                </div>
-            </div>
+    <main class="conteudo-principal">
+        <!-- Banner Hero -->
+        <section class="banner-hero banner-bermudas">
+            <img src="../imagens/banner-bermudas.jpeg" alt="Coleção Shorts e Bermudas Fresh Gallery" class="banner-imagem">
         </section>
 
-        <div class="secao-header">
-            <h2>Catálogo Completo (20 peças)</h2>
-            <div class="filtros-categorias">
-                <a href="index.html" class="filtro-btn">Saias e Vestidos</a>
-                <a href="bermudas.html" class="filtro-btn ativo">Shorts e Bermudas</a>
-            </div>
-        </div>
+        <!-- Grade de Produtos -->
+        <section class="secao-produtos" id="colecao">
+            <h2 class="titulo-secao">Explore nossa coleção</h2>
 
-        <div class="box-container" id="produtos">
-            <div class="box" data-nome="bermuda preta esportiva">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Destaque</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-1.jpg" alt="Bermuda preta esportiva">
+            <div class="grade-produtos">
+                <!-- Produto 1 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/bermuda-1.jpg" alt="Bermuda preta casual dry-fit">
                     </div>
-                    <h2>Bermuda preta esportiva</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda preta esportiva')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda cinza mescla zíper">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Novo</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-2.jpg" alt="Bermuda cinza mescla zíper">
+                    <div class="card-info">
+                        <h3>Bermuda preta casual dry-fit</h3>
+                        <p class="preco">R$ 919,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
                     </div>
-                    <h2>Bermuda cinza mescla zíper</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda cinza mescla zíper')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda chino bege areia">
-                <div>
-                    <div class="box-img">
-                        
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-3.jpg" alt="Bermuda chino bege areia">
-                    </div>
-                    <h2>Bermuda chino bege areia</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda chino bege areia')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda azul marinho cordão">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Oferta</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-4.jpg" alt="Bermuda azul marinho cordão">
-                    </div>
-                    <h2>Bermuda azul marinho cordão</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda azul marinho cordão')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda azul claro algodão">
-                <div>
-                    <div class="box-img">
-                        
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-5.jpg" alt="Bermuda azul claro algodão">
-                    </div>
-                    <h2>Bermuda azul claro algodão</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda azul claro algodão')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda verde musgo comfort">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Verão</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-6.jpg" alt="Bermuda verde musgo comfort">
-                    </div>
-                    <h2>Bermuda verde musgo comfort</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda verde musgo comfort')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda cinza social alfaiataria">
-                <div>
-                    <div class="box-img">
-                        
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-7.jpg" alt="Bermuda cinza social alfaiataria">
-                    </div>
-                    <h2>Bermuda cinza social alfaiataria</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda cinza social alfaiataria')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda preta com listras laterais">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Destaque</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-8.jpg" alt="Bermuda preta com listras laterais">
-                    </div>
-                    <h2>Bermuda preta com listras laterais</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda preta com listras laterais')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="shorts treino black dry-fit">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Sport</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-1.jpg" alt="Shorts treino black dry-fit">
-                    </div>
-                    <h2>Shorts treino black dry-fit</h2>
-                    <p class="parcela">ou 2x de R$ 44,95 sem juros</p>
-                    <p class="preco">R$ 89,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Shorts treino black dry-fit')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda sarja areia premium">
-                <div>
-                    <div class="box-img">
-                        
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-3.jpg" alt="Bermuda sarja areia premium">
-                    </div>
-                    <h2>Bermuda sarja areia premium</h2>
-                    <p class="parcela">ou 2x de R$ 47,95 sem juros</p>
-                    <p class="preco">R$ 95,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda sarja areia premium')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda casual marinho leve">
-                <div>
-                    <div class="box-img">
-                        
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-4.jpg" alt="Bermuda casual marinho leve">
-                    </div>
-                    <h2>Bermuda casual marinho leve</h2>
-                    <p class="parcela">ou 2x de R$ 42,95 sem juros</p>
-                    <p class="preco">R$ 85,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda casual marinho leve')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="bermuda verde militar essencial">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Oferta</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/bermuda-6.jpg" alt="Bermuda verde militar essencial">
-                    </div>
-                    <h2>Bermuda verde militar essencial</h2>
-                    <p class="parcela">ou 2x de R$ 46,45 sem juros</p>
-                    <p class="preco">R$ 92,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Bermuda verde militar essencial')">Adicionar ao carrinho</a>
-            </div>
+                </article>
 
-            <div class="box" data-nome="short alfaiataria creme cintura alta">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Destaque</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-1.jpg" alt="Short alfaiataria creme cintura alta">
+                <!-- Produto 2 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/bermuda-2.jpg" alt="Bermuda caqui casual conforto">
                     </div>
-                    <h2>Short alfaiataria creme cintura alta</h2>
-                    <p class="parcela">ou 3x de R$ 36,63 sem juros</p>
-                    <p class="preco">R$ 109,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short alfaiataria creme cintura alta')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short jeans cintura alta barra desfiada">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Novo</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-2.jpg" alt="Short jeans cintura alta barra desfiada">
+                    <div class="card-info">
+                        <h3>Bermuda caqui casual conforto</h3>
+                        <p class="preco">R$ 939,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
                     </div>
-                    <h2>Short jeans cintura alta barra desfiada</h2>
-                    <p class="parcela">ou 3x de R$ 33,30 sem juros</p>
-                    <p class="preco">R$ 99,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short jeans cintura alta barra desfiada')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short branco cintura alta com cordão dourado">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Verão</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-3.jpg" alt="Short branco cintura alta com cordão dourado">
+                </article>
+
+                <!-- Produto 3 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/bermuda-3.jpg" alt="Bermuda azul casual alfaiataria">
                     </div>
-                    <h2>Short branco cintura alta com cordão dourado</h2>
-                    <p class="parcela">ou 3x de R$ 34,96 sem juros</p>
-                    <p class="preco">R$ 104,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short branco cintura alta com cordão dourado')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short verde-água cintura alta cinto duplo">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Destaque</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-4.jpg" alt="Short verde-água cintura alta cinto duplo">
+                    <div class="card-info">
+                        <h3>Bermuda azul casual alfaiataria</h3>
+                        <p class="preco">R$ 979,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
                     </div>
-                    <h2>Short verde-água cintura alta cinto duplo</h2>
-                    <p class="parcela">ou 3x de R$ 38,30 sem juros</p>
-                    <p class="preco">R$ 114,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short verde-água cintura alta cinto duplo')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short saia bege caramelo com laço frontal">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Oferta</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-5.jpg" alt="Short saia bege caramelo com laço frontal">
+                </article>
+
+                <!-- Produto 4 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/bermuda-4.jpg" alt="Bermuda verde musgo casual">
                     </div>
-                    <h2>Short saia bege caramelo com laço frontal</h2>
-                    <p class="parcela">ou 3x de R$ 36,63 sem juros</p>
-                    <p class="preco">R$ 109,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short saia bege caramelo com laço frontal')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short jeans lavagem clara bolsos frontais">
-                <div>
-                    <div class="box-img">
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-6.jpg" alt="Short jeans lavagem clara bolsos frontais">
+                    <div class="card-info">
+                        <h3>Bermuda verde musgo casual</h3>
+                        <p class="preco">R$ 929,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
                     </div>
-                    <h2>Short jeans lavagem clara bolsos frontais</h2>
-                    <p class="parcela">ou 3x de R$ 33,30 sem juros</p>
-                    <p class="preco">R$ 99,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short jeans lavagem clara bolsos frontais')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short azul listrado godê cintura alta">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Novo</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-7.jpg" alt="Short azul listrado godê cintura alta">
+                </article>
+
+                <!-- Produto 5 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/short-1.jpg" alt="Short clochard caqui feminino">
                     </div>
-                    <h2>Short azul listrado godê cintura alta</h2>
-                    <p class="parcela">ou 3x de R$ 31,63 sem juros</p>
-                    <p class="preco">R$ 94,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short azul listrado godê cintura alta')">Adicionar ao carrinho</a>
-            </div>
-            <div class="box" data-nome="short alfaiataria marrom café com pregas">
-                <div>
-                    <div class="box-img">
-                        <span class="tag-oferta">Oferta</span>
-                        <button type="button" class="btn-favorito" onclick="alternarFavorito(this)" title="Favoritar">♡</button>
-                        <img src="../img/short-8.jpg" alt="Short alfaiataria marrom café com pregas">
+                    <div class="card-info">
+                        <h3>Short clochard caqui feminino</h3>
+                        <p class="preco">R$ 989,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
                     </div>
-                    <h2>Short alfaiataria marrom café com pregas</h2>
-                    <p class="parcela">ou 3x de R$ 34,96 sem juros</p>
-                    <p class="preco">R$ 104,90</p>
-                </div>
-                <a href="javascript:void(0)" class="btn-carrinho" onclick="adicionarCarrinho('Short alfaiataria marrom café com pregas')">Adicionar ao carrinho</a>
+                </article>
+
+                <!-- Produto 6 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/short-2.jpg" alt="Short jeans feminino cintura alta">
+                    </div>
+                    <div class="card-info">
+                        <h3>Short jeans feminino cintura alta</h3>
+                        <p class="preco">R$ 949,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <!-- Produto 7 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/short-3.jpg" alt="Short alfaiataria azul feminino">
+                    </div>
+                    <div class="card-info">
+                        <h3>Short alfaiataria azul feminino</h3>
+                        <p class="preco">R$ 959,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <!-- Produto 8 -->
+                <article class="card-produto">
+                    <div class="card-imagem">
+                        <img src="../img/short-4.jpg" alt="Short clochard marrom feminino">
+                    </div>
+                    <div class="card-info">
+                        <h3>Short clochard marrom feminino</h3>
+                        <p class="preco">R$ 999,90</p>
+                        <button type="button" class="btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
             </div>
-        </div>
+        </section>
+           
     </main>
-    <footer class="rodape">
+ <footer class="rodape">
+      <div class="links-rodape">
+        <a href="#">Políticas</a>
+        <a href="#">Ajuda</a>
+        <a href="#">Contato</a>
+      </div>
 
-        <div class="links-rodape">
-            <a href="#">Políticas</a>
-            <a href="#">Ajuda</a>
-            <a href="#">Contato</a>
-        </div>
-
-    <div class="redes-sociais">
-
-        <a href="https://www.instagram.com/fre.shgallery?knvt=MWhyMzY3cWl2NjNtZw%3D%3D&utm_source=qr">
-            <img src="../img.inicio/instagram.png" alt="Instagram">
+      <div class="redes-sociais">
+        <a href="#">
+          <img src="../imginicio/instagram.png" alt="Instagram" />
         </a>
-
-        <a href="https://www.tiktok.com/@freshgallery_?is_from_webapp=1&sender_device=pc">
-            <img src="../img.inicio/tiktok.png" alt="TikTok">
+        <a href="#">
+          <img src="../imginicio/tiktok.png" alt="TikTok" />
         </a>
-
-        <a href="https://youtube.com/@fresh.gallery?si=iYrLkUD3GgqITX5h">
-            <img src="../img.inicio/youtube.png" alt="YouTube">
+        <a href="#">
+          <img src="../imginicio/youtube.png" alt="YouTube" />
         </a>
-
-    </div>
-
+      </div>
     </footer>
-
-    <div class="toast" id="toast">Produto adicionado ao carrinho!</div>
-
-    <script>
-        let totalCarrinho = 0;
-
-        function adicionarCarrinho(nomeProduto) {
-            totalCarrinho++;
-            document.getElementById('contadorCarrinho').innerText = totalCarrinho;
-            mostrarToast('✓ "' + nomeProduto + '" adicionado ao carrinho!');
-        }
-
-        function alternarFavorito(btn) {
-            btn.classList.toggle('favoritado');
-            btn.innerText = btn.classList.contains('favoritado') ? '♥' : '♡';
-        }
-
-        function mostrarToast(mensagem) {
-            const toast = document.getElementById('toast');
-            toast.innerText = mensagem;
-            toast.classList.add('mostrar');
-            setTimeout(() => {
-                toast.classList.remove('mostrar');
-            }, 2500);
-        }
-
-        function filtrarProdutos() {
-            const termo = document.getElementById('campoBusca').value.toLowerCase();
-            const cards = document.querySelectorAll('.box');
-            cards.forEach(card => {
-                const nome = card.getAttribute('data-nome');
-                card.style.display = nome.includes(termo) ? 'flex' : 'none';
-            });
-        }
-    </script>
-
-</body>
-</html>

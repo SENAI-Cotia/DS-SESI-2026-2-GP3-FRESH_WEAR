@@ -1,0 +1,353 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #063e66;
+}
+
+.logo {
+    width: 300px;
+}
+
+.logo h1 {
+    font-family: Georgia, serif;
+    font-size: 52px;
+}
+
+.logo p {
+    letter-spacing: 9px;
+    margin-left: 22px;
+}
+
+nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 55px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+.icons {
+    margin-left: auto;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.lupa {
+    font-size: 20px;
+}
+
+.separador {
+    font-size: 20px;
+}
+
+.carrinho {
+    display: flex;
+    align-items: center;
+}
+
+.Menu{
+    background-color:#01223C;
+    display: flex;
+    height: 90px;
+   
+    a{
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 35px;
+        margin-top: 32.5px;
+        font-size: 18px;
+    }
+    img{
+        width: 120px;
+        height: 55px;
+        margin-top: 13px;
+        margin-left: 40px;  
+    }
+    .lupadomenu{
+        img{
+            width: 35px;
+            margin-left: 200px;
+            margin-top: 25px;
+            margin-right: 7px;
+            height: 35px;
+            color: white;
+        }
+    }
+    .barradepesquisa input{
+        width: 850px;
+        height: 35px;
+        border-radius: 20px;
+        margin-top: 25px;
+        margin-right: 150px;
+        box-shadow: none;
+        border: none;
+    }
+}
+
+
+main {
+    width: 100%;
+    min-height: 900px;
+    background: white;
+}
+
+.pagina {
+    width: 1210px;
+    min-height: 900px;
+    margin: auto;
+    padding: 25px 42px;
+    background: white;
+}
+
+.etapas {
+    width: 660px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 13px;
+    color: #ccc;
+}
+
+.etapas div {
+    width: 90px;
+    line-height: 16px;
+}
+
+.etapas .ativo {
+    color: #073f68;
+}
+
+.etapas span {
+    width: 75px;
+    height: 1px;
+    background: #ddd;
+}
+
+h2 {
+    margin-top: 15px;
+    font-size: 26px;
+}
+
+main > p {
+    margin: 6px 0 14px;
+    font-size: 16px;
+}
+
+.conteudo {
+    display: flex;
+    gap: 80px;
+    margin-top: 25px;
+}
+
+.formulario {
+    width: 680px;
+}
+
+.caixa {
+    border: 1px solid #d3d3d3;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+}
+
+.dados-pessoais {
+    min-height: auto;
+}
+
+.endereco {
+    min-height: auto;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 45px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #063e66;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 8px;
+    padding: 8px 12px;
+    font-size: 15px;
+    color: #222;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #073f68;
+}
+
+.produto {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.produto span {
+    line-height: 17px;
+}
+
+.produto > b {
+    white-space: nowrap;
+}
+
+.resumo {
+    margin-left: 20px;
+    margin-top: 0;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 400px;
+    height: fit-content;
+}
+
+.resumo h1 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #073f68;
+}
+
+.resumo .pedido1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+}
+
+.resumo .precos {
+    display: block;
+}
+
+.resumo p,
+.resumo h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.resumo h2 {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    font-size: 18px;
+}
+
+.resumo .precocinza {
+    color: gray;
+    margin-top: 15px;
+    text-decoration: line-through;
+}
+
+.resumo .resumocerto {
+    margin-top: 0;
+}
+
+.resumo .precocinza2 {
+    margin-left: 10px;
+    margin-top: 40px;
+}
+
+.resumo .precocinza3 {
+    margin-left: 80px;
+    margin-top: 40px;
+}
+
+.resumo .precocinza4 {
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+.resumo p {
+    margin-top: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.resumo .blocovalor {
+    background-color: black;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    margin-top: 35px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.resumo .blocovalor a {
+    color: white;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    display: block;
+}
+
+.rodape {
+    background-color: #0b263b;
+    width: 100%;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 40px;
+}
+
+.links-rodape {
+    display: flex;
+    gap: 30px;
+}
+
+.links-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.redes-sociais {
+    position: absolute;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.redes-sociais img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
